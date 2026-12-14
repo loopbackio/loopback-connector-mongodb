@@ -1,3 +1,23 @@
+2026-12-14, Version 8.0.5
+=========================
+
+ * chore: update dependency loopback-connector to ^8.0.6 (renovate[bot])
+
+ * chore: update dependency mongodb to ^7.10.0 (renovate[bot])
+
+ * chore: update dependency loopback-datasource-juggler to v7.0.6 (renovate[bot])
+
+ * fix: set includeResultMetadata in functions returning data (Andy Edwards)
+
+ * chore: update dependency mongodb to v7 [security] (renovate[bot])
+
+ * chore: update dependency node to v22.24.0 (renovate[bot])
+
+ * chore: lock file maintenance (renovate[bot])
+
+ * chore: update commitlint monorepo to ^21.3.0 (renovate[bot])
+
+
 2026-11-15, Version 8.0.4
 =========================
 
