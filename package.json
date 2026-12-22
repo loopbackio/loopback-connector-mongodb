@@ -34,7 +34,7 @@
   "license": "MIT",
   "dependencies": {
     "async": "^3.2.6",
-    "bson": "^7.4.0",
+    "bson": "^8.0.0",
     "debug": "^4.4.3",
     "loopback-connector": "^8.0.6",
     "mongodb": "^7.10.1",
